@@ -1,38 +1,47 @@
-### Вячеслав Дерябин · Vyacheslav Deryabin
+# Вячеслав Дерябин
 
-Парсинг, документы и автоматизация рутины на Python. От пилота на ваших данных до работающего процесса.
+> Автоматизация данных и документов: парсинг прайсов, документы в Excel, Telegram-боты, ИИ-агенты, сайты. Пилот на ваших данных — до оплаты.
 
-**What I do**
-- **Data** — parsers and scrapers for public pages: pagination, dynamic loading, deduplication, a `source` column for every row
-- **Documents** — PDF / DOCX / XLSX and scans (OCR) into a structured table by your exact field schema
-- **Automation** — Excel / Google Sheets reports, reconciliation of exports, scheduled jobs
-- **Bots** — Telegram: requests, menus, in-chat admin panel, payment links
-- **AI** — LLM integrations with validation of the result
+**Сайт:** [ai-deryabin.ru](https://ai-deryabin.ru) · **Telegram:** [@Vyacheslav_Neuro](https://t.me/Vyacheslav_Neuro) · **Почта:** neuroexpertv.d@gmail.com · Нижний Новгород
 
-**Selected work**
-- Unattended market-data monitoring — asyncio, WebSocket, 24/7
-- B2B supplier catalog — React 19 + TypeScript, from mockup to deploy
-- Telegram automation with payments and in-chat admin panel
-- Cinematic 3D site — Vite + Three.js + GSAP
+## Чем занимаюсь
 
-**Stack**
+- **Парсинг и сбор данных** — каталоги, прайсы, объявления. Пагинация, динамическая загрузка, дедупликация, колонка «источник».
+- **Документы, сметы, отчёты → таблицы** — PDF/Word/Excel/сканы (OCR). Сметы и ведомости знаю изнутри (10 лет инженером).
+- **Telegram/MAX-боты и ИИ-агенты** — заявки, меню, админ-панели.
+- **Сайты и интерфейсы** — от статики до React + TypeScript + Supabase.
 
-`Python` `TypeScript` `FastAPI` `React` `Next.js` `PostgreSQL` `Redis` `ClickHouse`
-`asyncio` `WebSocket` `Playwright` `Tesseract` `Three.js`
+## Живые проекты
 
-**Working on**
+| Проект | Статус | Ссылка |
+|---|---|---|
+| **Арсенал** — сайт промышленного поставщика | продакшн | [arsenalcom.ru](https://arsenalcom.ru) |
+| **Arbarea Mobile** — каталог изделий из дерева, оплата, ИИ | продакшн | [vercel.app](https://arbarea-mobile-app.vercel.app/) |
+| **Аудит сайта** — 12 проверок, оценка A–F | инструмент | [audit.ai-deryabin.ru](https://audit.ai-deryabin.ru/) |
+| **Автоклуб8** — онлайн-запись автосервиса | демо | [pythonanywhere](https://vyacheslavvvv.pythonanywhere.com/) |
+| **Ивановы** — запись в фотостудию (PWA) | демо | [ivanovs/demo](https://ai-deryabin.ru/ivanovs/demo.html) |
+| **ГРАННАТ** — приложение детской фотостудии | демо | [grannat](https://ai-deryabin.ru/grannat/) |
+| **print-demo** — образцы печатной продукции | демо | [surge.sh](https://deryabin-print.surge.sh) |
 
-Document extraction pipeline (PDF/DOCX/XLSX + OCR → structured table) and a
-company-data scraper that turns a region + industry code into a clean Excel base.
+Всё в одном месте: [ai-deryabin.ru/tools/](https://ai-deryabin.ru/tools/)
 
-**How I work**
+## Репозитории
 
-First I look at your sample and show a small pilot — 50–100 rows or 3–5 documents —
-so the quality is visible before payment. Then we agree on the field schema, scope
-and deadline. The result is delivered as a ready file plus a launch instruction;
-source code and rights are a separate agreement.
+- [neuroexpert-vitrina](https://github.com/Vyacheslav-Derybin/neuroexpert-vitrina) — сайт-витрина (этот профиль работает на нём).
+- [autoclub8-demo](https://github.com/Vyacheslav-Derybin/autoclub8-demo) — демо записи автосервиса (FastAPI + SQLite).
+- [arsenal-platform](https://github.com/Vyacheslav-Derybin/arsenal-platform) — платформа промышленного поставщика.
+- [ARBAREA](https://github.com/Vyacheslav-Derybin/ARBAREA) — приложение Arbarea.
+- [ivanovs-demo](https://github.com/Vyacheslav-Derybin/ivanovs-demo) — запись фотостудии (сайт + API + голосовой агент).
 
-**Contacts**
+## Как работаю
 
-Freelance: [Kwork](https://kwork.ru/user/neuroexpertai) · [FL.ru](https://www.fl.ru/users/slava-derjbin/)
-Email: neuroexpertv.d@gmail.com
+1. **Пилот** — за 10–30 минут показываю 50–100 строк или 3–5 документов на ваших данных, бесплатно.
+2. **Согласование** — схема полей, объём, срок, стоимость. Работаю по договору.
+3. **Сдача** — готовый результат + инструкция по запуску. Права на код — отдельным соглашением.
+
+## Контакты
+
+- Telegram: [@Vyacheslav_Neuro](https://t.me/Vyacheslav_Neuro)
+- Kwork: [neuroexpertai](https://kwork.ru/user/neuroexpertai)
+- FL.ru: [slava-derjbin](https://www.fl.ru/users/slava-derjbin/)
+- Почта: neuroexpertv.d@gmail.com
